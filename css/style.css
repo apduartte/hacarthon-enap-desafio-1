@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    padding-top:120px;
+    padding-bottom:80px;
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.hero-img{
+    max-height:500px;
+    object-fit:cover;
+}
+
+.section{
+    padding:80px 0;
+}
+
+.stat-box{
+    background:#f5f7fa;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:600;
+}
+
+.card{
+    border:none;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.success-card{
+    border-left:5px solid #28a745;
+}
+
+.card-data{
+    padding:25px;
+    text-align:center;
+}
+
+.icon{
+    font-size:40px;
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.cta{
+    background:linear-gradient(
+        135deg,
+        #2E7D32,
+        #1565C0
+    );
+
+    color:white;
+
+    padding:100px 0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    padding:40px 0;
+}
